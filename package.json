@@ -1,0 +1,1 @@
+{"description":"TemplateGuard - GitHub App that enforces PR/Issue template compliance with a Check Run gate (S16)","engines":{"node":">=20"},"main":"src/server.js","name":"template-guard","private":true,"scripts":{"start":"node src/server.js","test":"node --test test/*.test.js"},"type":"commonjs","version":"0.1.0"}
