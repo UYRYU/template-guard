@@ -1,0 +1,7 @@
+# TemplateGuard optional config — place at .github/template-guard.yml
+# requiredSections:
+#   - Summary
+# excludeSections:
+#   - Risk / rollback
+# exemptLabels: [dependencies, automated]
+checkboxes: on
